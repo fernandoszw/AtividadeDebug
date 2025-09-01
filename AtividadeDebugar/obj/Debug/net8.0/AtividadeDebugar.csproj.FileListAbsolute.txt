@@ -1,0 +1,14 @@
+c:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.AssemblyInfoInputs.cache
+c:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.AssemblyInfo.cs
+c:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.csproj.CoreCompileInputs.cache
+C:\Users\426141624\Documents\AtividadeDebugar\bin\Debug\net8.0\AtividadeDebugar.exe
+C:\Users\426141624\Documents\AtividadeDebugar\bin\Debug\net8.0\AtividadeDebugar.deps.json
+C:\Users\426141624\Documents\AtividadeDebugar\bin\Debug\net8.0\AtividadeDebugar.runtimeconfig.json
+C:\Users\426141624\Documents\AtividadeDebugar\bin\Debug\net8.0\AtividadeDebugar.dll
+C:\Users\426141624\Documents\AtividadeDebugar\bin\Debug\net8.0\AtividadeDebugar.pdb
+C:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.dll
+C:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\refint\AtividadeDebugar.dll
+C:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.pdb
+C:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\AtividadeDebugar.genruntimeconfig.cache
+C:\Users\426141624\Documents\AtividadeDebugar\obj\Debug\net8.0\ref\AtividadeDebugar.dll

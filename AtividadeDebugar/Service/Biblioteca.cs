@@ -1,0 +1,45 @@
+using System;
+using System.Collections.Generic;
+using BibliotecaApp.Models;
+
+namespace BibliotecaApp.Services
+{
+    public class Biblioteca
+    {
+        private List<Livro> catalogo;
+        public List<Emprestimo> Emprestimos { get; set; }
+        private List<Usuario> usuarios;
+        private List<Funcionario> funcionarios;
+
+        public Biblioteca()
+        {
+            catalogo = new List<Livro>();
+            usuarios = new List<Usuario>();
+            funcionarios = new List<Funcionario>();
+            Emprestimos = new List<Emprestimo>();
+        }
+
+        public void AdicionarLivro(Livro livro)
+        {
+            catalogo.Add(livro);
+        }
+
+        public void RegistrarUsuario(Usuario u)
+        {
+            usuarios.Add(u);
+        }
+
+        public void ContratarFuncionario(Funcionario f)
+        {
+            funcionarios.Add(f);
+        }
+
+        public void MostrarCatalogo()
+        {
+            foreach (var l in catalogo)
+            {
+                l.ExibirInformacoes();
+            }
+        }
+    }
+}
